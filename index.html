@@ -1130,9 +1130,15 @@
         }
 
         .bch-cards-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 1.25rem;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 1.15rem;
+        }
+
+        .bch-cards-grid .leader-card {
+            flex: 0 1 calc(33.333% - 0.85rem);
+            min-width: 175px;
         }
 
         .leader-card {
@@ -2439,9 +2445,13 @@
                 grid-template-columns: repeat(2, 1fr);
             }
 
-            .bcs-cards-grid,
-            .bch-cards-grid {
+            .bcs-cards-grid {
                 grid-template-columns: 1fr;
+            }
+
+            .bch-cards-grid .leader-card {
+                flex: 1 1 100%;
+                min-width: 0;
             }
         }
 
@@ -4217,7 +4227,7 @@
                         <div class="hero-stat-label">Thành viên lớp</div>
                     </div>
                     <div class="hero-stat-card">
-                        <div class="hero-stat-value" data-target="5">0</div>
+                        <div class="hero-stat-value" data-target="7">0</div>
                         <div class="hero-stat-label">BCS &amp; BCH Đoàn</div>
                     </div>
                     <div class="hero-stat-card">
@@ -4709,7 +4719,7 @@
                             <span>🔥</span>
                             <span>Ban Chấp Hành Chi Đoàn</span>
                         </h3>
-                        <span class="leadership-group-count">03 Nhân sự</span>
+                        <span class="leadership-group-count">05 Nhân sự</span>
                     </div>
 
                     <div class="bch-cards-grid">
@@ -4723,23 +4733,43 @@
                             <span class="leader-hint">Nhấn để xem thẻ</span>
                         </div>
 
-                        <div class="leader-card js-student-trigger" data-stt="29">
+                        <div class="leader-card js-student-trigger" data-stt="16">
                             <div class="leader-avatar">
-                                <span>PH</span>
-                                <span class="leader-stt-pill">#29</span>
+                                <span>KD</span>
+                                <span class="leader-stt-pill">#16</span>
                             </div>
                             <span class="leader-role-badge">Phó Bí Thư</span>
-                            <div class="leader-name">Huỳnh Phước Hậu</div>
+                            <div class="leader-name">Lê Khánh Duy</div>
                             <span class="leader-hint">Nhấn để xem thẻ</span>
                         </div>
 
-                        <div class="leader-card js-student-trigger" data-stt="31">
+                        <div class="leader-card js-student-trigger" data-stt="13">
                             <div class="leader-avatar">
-                                <span>MK</span>
-                                <span class="leader-stt-pill">#31</span>
+                                <span>CC</span>
+                                <span class="leader-stt-pill">#13</span>
                             </div>
                             <span class="leader-role-badge">UV Ban Chấp Hành</span>
-                            <div class="leader-name">Cao Lê Minh Khang</div>
+                            <div class="leader-name">Võ Cao Cường</div>
+                            <span class="leader-hint">Nhấn để xem thẻ</span>
+                        </div>
+
+                        <div class="leader-card js-student-trigger" data-stt="33">
+                            <div class="leader-avatar">
+                                <span>CV</span>
+                                <span class="leader-stt-pill">#33</span>
+                            </div>
+                            <span class="leader-role-badge">UV Ban Chấp Hành</span>
+                            <div class="leader-name">Nguyễn Chí Vĩ</div>
+                            <span class="leader-hint">Nhấn để xem thẻ</span>
+                        </div>
+
+                        <div class="leader-card js-student-trigger" data-stt="14">
+                            <div class="leader-avatar">
+                                <span>HD</span>
+                                <span class="leader-stt-pill">#14</span>
+                            </div>
+                            <span class="leader-role-badge">UV Ban Chấp Hành</span>
+                            <div class="leader-name">Nguyễn Hoàng Dân</div>
                             <span class="leader-hint">Nhấn để xem thẻ</span>
                         </div>
                     </div>
@@ -4764,8 +4794,8 @@
                 <div class="filter-pills-group" id="filterPillsGroup">
                     <button type="button" class="filter-pill active" data-filter="all">Tất cả (38)</button>
                     <button type="button" class="filter-pill" data-filter="bcs">Ban Cán Sự (2)</button>
-                    <button type="button" class="filter-pill" data-filter="bch">BCH Chi Đoàn (3)</button>
-                    <button type="button" class="filter-pill" data-filter="member">Thành Viên (33)</button>
+                    <button type="button" class="filter-pill" data-filter="bch">BCH Chi Đoàn (5)</button>
+                    <button type="button" class="filter-pill" data-filter="member">Thành Viên (31)</button>
                 </div>
 
                 <div class="toolbar-right-controls">
@@ -5047,8 +5077,10 @@
                     <ul class="footer-links-list">
                         <li><span class="footer-link">Lớp trưởng: Biện Bảo Biên</span></li>
                         <li><span class="footer-link">Bí thư: Kim Tuấn An</span></li>
-                        <li><span class="footer-link">Phó Bí thư: Huỳnh Phước Hậu</span></li>
-                        <li><span class="footer-link">UV BCH: Cao Lê Minh Khang</span></li>
+                        <li><span class="footer-link">Phó Bí thư: Lê Khánh Duy</span></li>
+                        <li><span class="footer-link">UV BCH: Võ Cao Cường</span></li>
+                        <li><span class="footer-link">UV BCH: Nguyễn Chí Vĩ</span></li>
+                        <li><span class="footer-link">UV BCH: Nguyễn Hoàng Dân</span></li>
                         <li><span class="footer-link">LP Học tập: Nguyễn Khánh Duy</span></li>
                     </ul>
                 </div>
@@ -5228,7 +5260,7 @@
                 group: "bch",
                 avatar: "",
                 specialty: "Thiết kế mạch PCB",
-                unit: "Tập thể DA26KDA",
+                unit: "BCH Chi Đoàn",
                 quote: "Nỗ lực hôm nay để kiến tạo tương lai vững vàng ngày mai."
             },
             {
@@ -5238,7 +5270,7 @@
                 group: "bch",
                 avatar: "",
                 specialty: "Mạng truyền thông công nghiệp",
-                unit: "Tập thể DA26KDA",
+                unit: "BCH Chi Đoàn",
                 quote: "Sống hết mình với tuổi trẻ K26 Đại học Trà Vinh."
             },
             {
@@ -5258,7 +5290,7 @@
                 group: "bch",
                 avatar: "",
                 specialty: "Điện tử số & FPGA",
-                unit: "Tập thể DA26KDA",
+                unit: "BCH Chi Đoàn",
                 quote: "Tập trung mục tiêu, bứt phá giới hạn bản thân trên giảng đường."
             },
             {
@@ -5388,7 +5420,7 @@
                 group: "member",
                 avatar: "",
                 specialty: "Tổ chức phong trào Đoàn",
-                unit: "BCH Chi Đoàn",
+                unit: "Tập thể DA26KDA",
                 quote: "Sát cánh cùng Chi đoàn DA26KDA lan tỏa năng lượng tích cực và sáng tạo!"
             },
             {
@@ -5408,7 +5440,7 @@
                 group: "member",
                 avatar: "",
                 specialty: "Truyền thông & Sự kiện Chi đoàn",
-                unit: "BCH Chi Đoàn",
+                unit: "Tập thể DA26KDA",
                 quote: "Xung kích, năng động, kết nối mọi thành viên trong các phong trào Đoàn!"
             },
             {
@@ -5428,7 +5460,7 @@
                 group: "bch",
                 avatar: "",
                 specialty: "Điện tử viễn thông cơ bản",
-                unit: "Tập thể DA26KDA",
+                unit: "BCH Chi Đoàn",
                 quote: "Vững vàng kiến thức nền tảng, sẵn sàng đón đầu công nghệ mới."
             },
             {
